@@ -1,0 +1,25 @@
+# Environment & local secrets
+.env
+
+# Local databases & Python caches
+*.db
+sentirx.db
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Non-code reports, docs, PDFs, screenshots & scratch scripts
+screenshots/
+scratch/
+*.md
+!README.md
+*.pdf
+Sentrix_OS_Review2_Report.html
+
+# OS / IDE metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

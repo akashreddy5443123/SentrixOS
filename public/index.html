@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>Sentirx OS — Autonomous Project Intelligence & Squad Orchestration</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN configured with preflight disabled to preserve existing internal dashboard styles -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      corePlugins: {
+        preflight: false,
+      },
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              200: '#c7d2fe',
+              300: '#a5b4fc',
+              400: '#818cf8',
+              500: '#6366f1',
+              600: '#4f46e5', // Primary Modern Indigo
+              700: '#4338ca',
+              800: '#3730a3',
+              900: '#0f172a', // Deep slate
+              navy: '#0f172a',
+              sky: '#0284c7',
+            },
+            surface: {
+              light: '#f8fafc', // Crisp modern slate-50
+              card: '#ffffff',
+              border: '#e2e8f0',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+            heading: ['Manrope', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+          },
+          boxShadow: {
+            'soft': '0 1px 3px 0 rgba(15, 23, 42, 0.05), 0 1px 2px -1px rgba(15, 23, 42, 0.03)',
+            'clean-card': '0 4px 20px -2px rgba(79, 70, 229, 0.06), 0 2px 6px -1px rgba(15, 23, 42, 0.03)',
+            'clean-hover': '0 12px 30px -4px rgba(79, 70, 229, 0.12), 0 4px 10px -2px rgba(15, 23, 42, 0.04)',
+            'blue-glow': '0 8px 24px -4px rgba(79, 70, 229, 0.25)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Theme Initialization Script (Instant Zero-Flicker Execution) -->
+  <script>
+    (function() {
+      try {
+        const mode = localStorage.getItem('sentirx_theme_mode');
+        if (mode === 'dark') {
+          document.documentElement.classList.add('dark');
+          document.addEventListener('DOMContentLoaded', () => {
+            document.body.classList.add('dark-theme');
+          });
+        }
+      } catch(e) {}
+    })();
+  </script>
+
+  <!-- Internal Workspace Stylesheet with cache busting -->
+  <link rel="stylesheet" href="css/styles.css?v=6.6">
+
+  <style>
+    /* Reset browser default link underlines and blue coloring */
+    a, a:hover, a:focus, a:visited, a:active {
+      text-decoration: none !important;
+      color: inherit;
+    }
+    a * {
+      text-decoration: none !important;
+    }
+    .public-nav-link {
+      text-decoration: none !important;
+      white-space: nowrap !important;
+    }
+    .material-symbols-outlined {
+      font-family: 'Material Symbols Outlined' !important;
+      font-weight: normal;
+      font-style: normal;
+      font-size: 20px;
+      line-height: 1;
+      letter-spacing: normal;
+      text-transform: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      white-space: nowrap;
+      word-wrap: normal;
+      direction: ltr;
+      vertical-align: middle;
+      -webkit-font-feature-settings: 'liga';
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Ambient slow drift animations for soft cloud blobs */
+    @keyframes blobDrift1 {
+      0% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(40px, -30px) scale(1.08); }
+      100% { transform: translate(-25px, 20px) scale(0.95); }
+    }
+    @keyframes blobDrift2 {
+      0% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(-45px, 30px) scale(1.1); }
+      100% { transform: translate(30px, -35px) scale(0.94); }
+    }
+    @keyframes blobDrift3 {
+      0% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(25px, 35px) scale(1.06); }
+      100% { transform: translate(-30px, -20px) scale(0.97); }
+    }
+    .animate-blob-1 {
+      animation: blobDrift1 22s ease-in-out infinite alternate;
+    }
+    .animate-blob-2 {
+      animation: blobDrift2 26s ease-in-out infinite alternate;
+    }
+    .animate-blob-3 {
+      animation: blobDrift3 19s ease-in-out infinite alternate;
+    }
+
+    /* Faint subtle dot-grid texture beneath cloud blobs for technical feel */
+    .hero-dot-grid {
+      background-image: radial-gradient(#4f46e5 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+
+    /* Clean modern slate typography */
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Manrope', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: #0f172a;
+      letter-spacing: -0.025em;
+    }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+    .font-mono, .tabular-nums {
+      font-family: 'JetBrains Mono', monospace;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Clean Card Foundations */
+    .white-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      box-shadow: 0 1px 3px 0 rgba(15, 23, 42, 0.04);
+    }
+
+    @keyframes shimmerLoader {
+      0% { background-position: -200% 0; }
+      100% { background-position: 200% 0; }
+    }
+    .loader-shimmer-bar {
+      height: 4px;
+      width: 160px;
+      border-radius: 9999px;
+      background: linear-gradient(90deg, #e2e8f0 25%, #4f46e5 50%, #e2e8f0 75%);
+      background-size: 200% 100%;
+      animation: shimmerLoader 1.5s infinite linear;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-indigo-500/20 selection:text-indigo-900 bg-[#f8fafc] text-slate-800">
+  <div id="app">
+    <!-- Initial App Shell Loader (Ultra-Clean Frosted Glass & Indigo Accent) -->
+    <div style="height: 100vh; display: flex; align-items: center; justify-content: center; background: radial-gradient(circle at 50% 50%, rgba(79, 70, 229, 0.06), transparent 70%), var(--surface, #f8fafc); font-family: 'Inter', sans-serif;">
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 14px; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(20px); border: 1px solid #e2e8f0; padding: 32px 48px; border-radius: 28px; box-shadow: 0 20px 40px -12px rgba(15, 23, 42, 0.1), 0 2px 8px rgba(15, 23, 42, 0.04); text-align: center; max-width: 380px;">
+        <div style="width: 52px; height: 52px; border-radius: 16px; background: linear-gradient(135deg, #4f46e5, #6366f1); display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 24px -2px rgba(79, 70, 229, 0.35);">
+          <span class="material-symbols-outlined" style="font-size: 28px; color: #ffffff;">hub</span>
+        </div>
+        <div>
+          <div style="font-size: 18px; font-weight: 800; color: #0f172a; font-family: 'Manrope', sans-serif; letter-spacing: -0.02em;">Sentirx<span style="color: #4f46e5;">OS</span></div>
+          <div style="font-size: 12.5px; color: #64748b; font-weight: 500; margin-top: 2px;">Autonomous Project Intelligence Engine</div>
+        </div>
+        
+        <div class="loader-shimmer-bar"></div>
+
+        <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 600; color: #4f46e5; background: #eef2ff; padding: 5px 14px; border-radius: 9999px; border: 1px solid #c7d2fe;">
+          <span class="pulse-dot"></span>
+          <span>Connecting Resource Mesh...</span>
+        </div>
+
+        <button onclick="if(window.App){window.App.renderShell();if(window.Router)window.Router.handleRoute();}" style="background: none; border: none; font-size: 11.5px; color: #64748b; font-weight: 600; cursor: pointer; text-decoration: underline; margin-top: 4px; padding: 4px 8px;">
+          Click to Open Workspace Immediately ⚡
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Application Core Scripts with Cache Buster v=5.6 -->
+  <script src="js/api.js?v=5.6"></script>
+  <script src="js/store.js?v=6.3"></script>
+  
+  <!-- Dedicated Public Views -->
+  <script src="js/views/landingView.js?v=6.6"></script>
+  <script src="js/views/publicAiEngineView.js?v=6.6"></script>
+  <script src="js/views/publicFeaturesView.js?v=6.6"></script>
+  <script src="js/views/publicWhyChooseView.js?v=6.6"></script>
+  <script src="js/views/publicSquadLeadersView.js?v=6.6"></script>
+  <script src="js/views/publicWorkflowView.js?v=6.6"></script>
+  <script src="js/views/publicContactView.js?v=6.6"></script>
+  <script src="js/views/publicBenchmarksView.js?v=6.6"></script>
+  <script src="js/views/publicReviewStatusView.js?v=6.6"></script>
+
+  <!-- Internal Workspace Views (Core Resource Allocation Engine) -->
+  <script src="js/views/adminView.js?v=5.7"></script>
+  <script src="js/views/homeView.js?v=5.8"></script>
+  <script src="js/views/teamOpsView.js?v=5.7"></script>
+  <script src="js/views/projectPlannerView.js?v=5.7"></script>
+  <script src="js/views/allocationView.js?v=5.6"></script>
+  <script src="js/views/boardView.js?v=5.6"></script>
+  <script src="js/views/myTasksView.js?v=5.6"></script>
+  <script src="js/views/directoryView.js?v=5.6"></script>
+  <script src="js/views/profileView.js?v=5.6"></script>
+  <script src="js/views/decisionsView.js?v=5.6"></script>
+  <script src="js/views/leaveView.js?v=5.6"></script>
+  <script src="js/views/timesheetView.js?v=5.6"></script>
+  <script src="js/views/settingsView.js?v=5.6"></script>
+  <script src="js/views/loginView.js?v=6.6"></script>
+  <script src="js/views/compensationView.js?v=5.6"></script>
+  <script src="js/views/invoicesView.js?v=5.6"></script>
+  <script src="js/views/analyticsView.js?v=5.6"></script>
+  <script src="js/views/skillGapsView.js?v=5.6"></script>
+  <script src="js/views/auditView.js?v=5.6"></script>
+  <script src="js/views/reportsView.js?v=5.6"></script>
+
+  <!-- Shell Components & Boot -->
+  <script src="js/modals.js?v=5.6"></script>
+  <script src="js/router.js?v=6.4"></script>
+  <script src="js/app.js?v=6.6"></script>
+
+  <script>
+    (async function bootstrapSentirx() {
+      // Safety fail-safe: if init takes over 1.2s, force render shell so it never stays stuck
+      const bootTimeout = setTimeout(() => {
+        console.warn("Fast boot timer triggered: rendering shell");
+        if (window.App && window.App.renderShell) {
+          window.App.renderShell();
+          if (window.Router && window.Router.handleRoute) window.Router.handleRoute();
+        }
+      }, 1200);
+
+      try {
+        if (window.App && window.App.init) {
+          await window.App.init();
+        }
+      } catch (err) {
+        console.error("Sentirx OS Boot Exception:", err);
+        if (window.App && window.App.renderShell) {
+          window.App.renderShell();
+          if (window.Router && window.Router.handleRoute) window.Router.handleRoute();
+        }
+      } finally {
+        clearTimeout(bootTimeout);
+      }
+    })();
+  </script>
+</body>
+</html>

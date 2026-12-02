@@ -1,0 +1,982 @@
+{
+  "currentUser": {
+    "id": "EMP-001",
+    "name": "Alex Reed",
+    "role": "Manager",
+    "title": "Engineering Manager",
+    "email": "alex.reed@sentirx.ai",
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+    "availableRoles": [
+      "Admin",
+      "Manager",
+      "Employee"
+    ]
+  },
+  "employees": [
+    {
+      "id": "EMP-101",
+      "name": "Rahul Sharma",
+      "initials": "RS",
+      "role": "Senior Backend Engineer",
+      "department": "Engineering",
+      "joiningDate": "2024-01-15",
+      "loadPercentage": 92,
+      "status": "Medical Leave Thu-Fri",
+      "availability": "Limited",
+      "leaveStatus": {
+        "isOnLeave": true,
+        "leaveType": "Medical Leave",
+        "dates": "Thu, Oct 24 - Fri, Oct 25",
+        "returnDate": "2024-10-28"
+      },
+      "performanceScore": 4.8,
+      "attritionRisk": "Low",
+      "stars": 14,
+      "starRating": 4.9,
+      "badges": [
+        "\u26a1 Velocity MVP",
+        "\ud83c\udfaf 100% On-Time",
+        "\ud83d\udee0\ufe0f Architecture Ace"
+      ],
+      "leaderboardRank": 2,
+      "monthlyPoints": 1420,
+      "skills": [
+        {
+          "name": "Node.js",
+          "level": "Expert",
+          "score": 95
+        },
+        {
+          "name": "Stripe & Webhooks",
+          "level": "Expert",
+          "score": 92
+        },
+        {
+          "name": "PostgreSQL",
+          "level": "Advanced",
+          "score": 88
+        },
+        {
+          "name": "Docker",
+          "level": "Advanced",
+          "score": 85
+        },
+        {
+          "name": "Microservices",
+          "level": "Advanced",
+          "score": 84
+        }
+      ],
+      "currentAllocations": [
+        {
+          "project": "The Daily Roast",
+          "percentage": 60,
+          "role": "Lead Backend"
+        },
+        {
+          "project": "Alpha Helix",
+          "percentage": 32,
+          "role": "API Consulting"
+        }
+      ],
+      "activeTasksCount": 3,
+      "urgentWarnings": [
+        "Assigned TK-402 due Thursday during medical leave!"
+      ]
+    },
+    {
+      "id": "EMP-102",
+      "name": "Priya Nair",
+      "initials": "PN",
+      "role": "Lead Frontend Engineer",
+      "department": "Engineering",
+      "joiningDate": "2024-02-01",
+      "loadPercentage": 40,
+      "status": "Available",
+      "availability": "High",
+      "leaveStatus": {
+        "isOnLeave": false,
+        "leaveType": "None",
+        "dates": "None",
+        "returnDate": "Active"
+      },
+      "performanceScore": 4.9,
+      "attritionRisk": "Low",
+      "stars": 18,
+      "starRating": 5.0,
+      "badges": [
+        "\ud83c\udf1f Sprint Hero",
+        "\u26a1 Velocity MVP",
+        "\ud83c\udfa8 Pixel Perfect"
+      ],
+      "leaderboardRank": 1,
+      "monthlyPoints": 1680,
+      "skills": [
+        {
+          "name": "React & Next.js",
+          "level": "Expert",
+          "score": 98
+        },
+        {
+          "name": "TypeScript",
+          "level": "Expert",
+          "score": 96
+        },
+        {
+          "name": "Tailwind CSS",
+          "level": "Expert",
+          "score": 95
+        },
+        {
+          "name": "Node.js",
+          "level": "Advanced",
+          "score": 88
+        },
+        {
+          "name": "Stripe Checkout",
+          "level": "Advanced",
+          "score": 90
+        }
+      ],
+      "currentAllocations": [
+        {
+          "project": "The Daily Roast",
+          "percentage": 40,
+          "role": "Frontend Architect"
+        }
+      ],
+      "activeTasksCount": 1,
+      "urgentWarnings": []
+    },
+    {
+      "id": "EMP-103",
+      "name": "Anu Deshmukh",
+      "initials": "AD",
+      "role": "Senior Database & DevOps Engineer",
+      "department": "Infrastructure",
+      "joiningDate": "2023-11-10",
+      "loadPercentage": 65,
+      "status": "Available",
+      "availability": "Moderate",
+      "leaveStatus": {
+        "isOnLeave": false,
+        "leaveType": "None",
+        "dates": "None",
+        "returnDate": "Active"
+      },
+      "performanceScore": 4.7,
+      "attritionRisk": "Low",
+      "stars": 12,
+      "starRating": 4.7,
+      "badges": [
+        "\ud83d\udee1\ufe0f Zero Bug",
+        "\ud83d\ude80 Deploy Master"
+      ],
+      "leaderboardRank": 3,
+      "monthlyPoints": 1310,
+      "skills": [
+        {
+          "name": "PostgreSQL",
+          "level": "Expert",
+          "score": 96
+        },
+        {
+          "name": "MongoDB",
+          "level": "Advanced",
+          "score": 90
+        },
+        {
+          "name": "Kubernetes",
+          "level": "Advanced",
+          "score": 85
+        },
+        {
+          "name": "AWS",
+          "level": "Advanced",
+          "score": 88
+        },
+        {
+          "name": "Redis",
+          "level": "Intermediate",
+          "score": 80
+        }
+      ],
+      "currentAllocations": [
+        {
+          "project": "The Daily Roast",
+          "percentage": 35,
+          "role": "Data Architect"
+        },
+        {
+          "project": "Cloud Infra v2",
+          "percentage": 30,
+          "role": "DevOps"
+        }
+      ],
+      "activeTasksCount": 2,
+      "urgentWarnings": []
+    },
+    {
+      "id": "EMP-104",
+      "name": "Vikram Rao",
+      "initials": "VR",
+      "role": "Fullstack Engineer",
+      "department": "Engineering",
+      "joiningDate": "2024-03-15",
+      "loadPercentage": 85,
+      "status": "Heavy Load",
+      "availability": "Low",
+      "leaveStatus": {
+        "isOnLeave": false,
+        "leaveType": "None",
+        "dates": "None",
+        "returnDate": "Active"
+      },
+      "performanceScore": 4.5,
+      "attritionRisk": "Watch",
+      "stars": 9,
+      "starRating": 4.5,
+      "badges": [
+        "\u26a1 Speed Demon"
+      ],
+      "leaderboardRank": 4,
+      "monthlyPoints": 1150,
+      "skills": [
+        {
+          "name": "React",
+          "level": "Advanced",
+          "score": 86
+        },
+        {
+          "name": "Express",
+          "level": "Advanced",
+          "score": 84
+        },
+        {
+          "name": "PostgreSQL",
+          "level": "Intermediate",
+          "score": 78
+        },
+        {
+          "name": "GraphQL",
+          "level": "Intermediate",
+          "score": 75
+        }
+      ],
+      "currentAllocations": [
+        {
+          "project": "Apex CRM",
+          "percentage": 55,
+          "role": "Fullstack"
+        },
+        {
+          "project": "Alpha Helix",
+          "percentage": 30,
+          "role": "Frontend"
+        }
+      ],
+      "activeTasksCount": 3,
+      "urgentWarnings": [
+        "Workload at 85% capacity"
+      ]
+    },
+    {
+      "id": "EMP-105",
+      "name": "Sarah Jenkins",
+      "initials": "SJ",
+      "role": "Lead Product Designer",
+      "department": "Design",
+      "joiningDate": "2023-08-01",
+      "loadPercentage": 50,
+      "status": "Available",
+      "availability": "High",
+      "leaveStatus": {
+        "isOnLeave": false,
+        "leaveType": "None",
+        "dates": "None",
+        "returnDate": "Active"
+      },
+      "performanceScore": 4.9,
+      "attritionRisk": "Low",
+      "stars": 16,
+      "starRating": 4.9,
+      "badges": [
+        "\ud83c\udfa8 UI Maestro",
+        "\ud83e\udd1d Team Catalyst"
+      ],
+      "leaderboardRank": 5,
+      "monthlyPoints": 1100,
+      "skills": [
+        {
+          "name": "Figma",
+          "level": "Expert",
+          "score": 98
+        },
+        {
+          "name": "Design Systems",
+          "level": "Expert",
+          "score": 96
+        },
+        {
+          "name": "User Research",
+          "level": "Advanced",
+          "score": 90
+        },
+        {
+          "name": "Prototyping",
+          "level": "Advanced",
+          "score": 92
+        }
+      ],
+      "currentAllocations": [
+        {
+          "project": "The Daily Roast",
+          "percentage": 30,
+          "role": "Lead UI/UX Designer"
+        },
+        {
+          "project": "Apex CRM",
+          "percentage": 20,
+          "role": "Design Consultant"
+        }
+      ],
+      "activeTasksCount": 2,
+      "urgentWarnings": []
+    }
+  ],
+  "projects": [
+    {
+      "id": "PRJ-101",
+      "name": "The Daily Roast",
+      "client": "ABC Roasting Co",
+      "type": "E-commerce Platform",
+      "status": "Active",
+      "progress": 65,
+      "phase": "Week 6 of 8",
+      "estimatedCost": "\u20b94,80,000",
+      "timelineWeeks": 8,
+      "complexity": "Medium-High",
+      "teamSize": 4,
+      "health": "Needs Attention",
+      "healthColor": "yellow",
+      "description": "E-commerce web app for subscription artisanal coffee orders with recurring payments and custom roasting profiles.",
+      "clientNps": 9,
+      "onTimeDelivery": "94%",
+      "teamAllocated": [
+        "EMP-101",
+        "EMP-102",
+        "EMP-103",
+        "EMP-105"
+      ]
+    },
+    {
+      "id": "PRJ-102",
+      "name": "Alpha Helix Marketing",
+      "client": "Helix Biotech",
+      "type": "Client Portal & Analytics",
+      "status": "Active",
+      "progress": 82,
+      "phase": "Week 7 of 9",
+      "estimatedCost": "\u20b93,50,000",
+      "timelineWeeks": 9,
+      "complexity": "Medium",
+      "teamSize": 3,
+      "health": "On Track",
+      "healthColor": "green",
+      "description": "B2B client data visualization platform with encrypted audit records and real-time laboratory reporting.",
+      "clientNps": 10,
+      "onTimeDelivery": "98%",
+      "teamAllocated": [
+        "EMP-101",
+        "EMP-104"
+      ]
+    },
+    {
+      "id": "PRJ-103",
+      "name": "Apex CRM Platform",
+      "client": "Apex Retail Co",
+      "type": "Enterprise CRM",
+      "status": "Active",
+      "progress": 45,
+      "phase": "Week 3 of 10",
+      "estimatedCost": "\u20b96,20,000",
+      "timelineWeeks": 10,
+      "complexity": "High",
+      "teamSize": 4,
+      "health": "On Track",
+      "healthColor": "green",
+      "description": "Custom retail CRM pipeline with omnichannel ticket routing and WhatsApp Business synchronization.",
+      "clientNps": 8,
+      "onTimeDelivery": "92%",
+      "teamAllocated": [
+        "EMP-104",
+        "EMP-105"
+      ]
+    },
+    {
+      "id": "PRJ-104",
+      "name": "Cloud Infrastructure v2",
+      "client": "Internal Platform",
+      "type": "DevOps & SRE",
+      "status": "Active",
+      "progress": 90,
+      "phase": "Week 4 of 4",
+      "estimatedCost": "\u20b91,90,000",
+      "timelineWeeks": 4,
+      "complexity": "Medium",
+      "teamSize": 2,
+      "health": "On Track",
+      "healthColor": "green",
+      "description": "Multi-region Kubernetes deployment with automated blue-green rollouts and Prometheus alerts.",
+      "clientNps": 10,
+      "onTimeDelivery": "100%",
+      "teamAllocated": [
+        "EMP-103"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "TK-401",
+      "projectId": "PRJ-101",
+      "title": "Cart Checkout Flow",
+      "description": "Implement multistep shopping cart checkout with discount codes and shipping address selector.",
+      "status": "In Progress",
+      "assigneeId": "EMP-101",
+      "assigneeName": "Rahul Sharma",
+      "estimatedHours": 14,
+      "loggedHours": 9,
+      "priority": "Normal",
+      "deadline": "2024-10-25",
+      "comments": [
+        {
+          "author": "Sarah Jenkins",
+          "text": "Wireframes updated with 2-step checkout accordion.",
+          "time": "2 hours ago"
+        }
+      ]
+    },
+    {
+      "id": "TK-402",
+      "projectId": "PRJ-101",
+      "title": "Payment API Integration",
+      "description": "Connect Stripe Payments & 3DS webhook listeners for recurring auto-charge subscriptions.",
+      "status": "In Progress",
+      "assigneeId": "EMP-103",
+      "assigneeName": "Anu Deshmukh",
+      "estimatedHours": 8,
+      "loggedHours": 3,
+      "priority": "Critical",
+      "deadline": "2024-10-24",
+      "comments": [
+        {
+          "author": "System AI",
+          "text": "Delay Risk Detected: Negative slack of -2 days if not reassigned today.",
+          "time": "1 hour ago"
+        }
+      ]
+    },
+    {
+      "id": "TK-406",
+      "projectId": "PRJ-101",
+      "title": "Customer Profile Address Validator",
+      "description": "Build address auto-complete and pin code validation for delivery areas.",
+      "status": "In Progress",
+      "assigneeId": "EMP-101",
+      "assigneeName": "Rahul Sharma",
+      "estimatedHours": 6,
+      "loggedHours": 0,
+      "priority": "Normal",
+      "deadline": "2024-10-27",
+      "comments": []
+    },
+    {
+      "id": "TK-399",
+      "projectId": "PRJ-101",
+      "title": "Database Schema Migration",
+      "description": "Migrate coffee subscription schedules and customer wallet balances to PostgreSQL 16.",
+      "status": "Done",
+      "assigneeId": "EMP-103",
+      "assigneeName": "Anu Deshmukh",
+      "estimatedHours": 12,
+      "loggedHours": 11,
+      "priority": "Normal",
+      "deadline": "2024-10-20",
+      "comments": [
+        {
+          "author": "Anu Deshmukh",
+          "text": "Migration verified with zero replication lag.",
+          "time": "Yesterday"
+        }
+      ]
+    },
+    {
+      "id": "TK-408",
+      "projectId": "PRJ-102",
+      "title": "Biotech Telemetry Chart Visualizer",
+      "description": "D3.js custom charts for real-time enzymatic assay progression.",
+      "status": "In Progress",
+      "assigneeId": "EMP-104",
+      "assigneeName": "Vikram Rao",
+      "estimatedHours": 16,
+      "loggedHours": 8,
+      "priority": "High",
+      "deadline": "2024-10-26",
+      "comments": []
+    }
+  ],
+  "decisions": [
+    {
+      "id": "DEC-001",
+      "type": "Resourcing",
+      "title": "Reassign Payment API to Priya Nair",
+      "projectId": "PRJ-101",
+      "projectName": "The Daily Roast",
+      "category": "Team Reallocation",
+      "urgency": "High",
+      "status": "Approved",
+      "summary": "Move Payment API from Rahul to Priya.",
+      "why": "Rahul is on medical leave Thursday when the API is due. Priya is available at 40% workload and has built similar Node/Stripe webhooks.",
+      "whatToDo": "Approve reassignment to protect the sprint delivery date with zero delay.",
+      "impact": "Eliminates 2-day milestone delay. Priya workload increases from 40% to 56%.",
+      "actionPayload": {
+        "taskId": "TK-402",
+        "newAssigneeId": "EMP-102",
+        "newAssigneeName": "Priya Nair"
+      }
+    },
+    {
+      "id": "DEC-002",
+      "type": "Quality",
+      "title": "Assign Secondary Reviewer for DB Migrations",
+      "projectId": "PRJ-101",
+      "projectName": "The Daily Roast",
+      "category": "Governance",
+      "urgency": "Medium",
+      "status": "Approved",
+      "summary": "Assign Anu Deshmukh as secondary reviewer for MongoDB migrations.",
+      "why": "High-risk data migration slated for Sprint 3 release.",
+      "whatToDo": "Require two sign-offs before staging deployment.",
+      "impact": "Increases release reliability to 99.8%.",
+      "actionPayload": {
+        "taskId": "TK-399",
+        "reviewerId": "EMP-103"
+      }
+    },
+    {
+      "id": "DEC-003",
+      "type": "Budget",
+      "title": "Send Updated Milestone Estimate of \u20b92,15,000",
+      "projectId": "PRJ-101",
+      "projectName": "The Daily Roast",
+      "category": "Scope Change",
+      "urgency": "Medium",
+      "status": "Approved",
+      "summary": "Send updated milestone estimate of \u20b92,15,000 for additional webhook scope to ABC Roasting Co.",
+      "why": "Client requested 3 additional webhook triggers for custom ERP inventory.",
+      "whatToDo": "Approve quotation dispatch to client contact.",
+      "impact": "Adds \u20b945,000 margin without changing core launch date.",
+      "actionPayload": {
+        "amount": 215000,
+        "delta": 45000
+      }
+    }
+  ],
+  "timesheets": [
+    {
+      "employeeId": "EMP-101",
+      "employeeName": "Rahul Sharma",
+      "weekNumber": "Week 42",
+      "hours": {
+        "Mon": 8.0,
+        "Tue": 8.0,
+        "Wed": 8.0,
+        "Thu": 0.0,
+        "Fri": 0.0
+      },
+      "totalHours": 24.0,
+      "status": "Submitted",
+      "notes": "Medical leave taken Thu-Fri for outpatient procedure."
+    },
+    {
+      "employeeId": "EMP-102",
+      "employeeName": "Priya Nair",
+      "weekNumber": "Week 42",
+      "hours": {
+        "Mon": 7.5,
+        "Tue": 8.0,
+        "Wed": 8.5,
+        "Thu": 8.0,
+        "Fri": 8.0
+      },
+      "totalHours": 40.0,
+      "status": "Approved",
+      "notes": "Completed storefront navigation and started payment API pickup."
+    }
+  ],
+  "settings": {
+    "allowMultipleRoles": true,
+    "activePreset": "default",
+    "scoringWeights": {
+      "skillMatch": 40,
+      "availability": 20,
+      "performance": 20,
+      "overloadPenalty": 15,
+      "skillCurrency": 5
+    },
+    "thresholds": {
+      "capacityCeiling": 80,
+      "burnoutAlert": 85,
+      "stalledTaskHours": 48,
+      "minSkillProficiency": 3.0,
+      "rebalanceSensitivity": "Medium"
+    },
+    "notifications": {
+      "inApp": true,
+      "email": true,
+      "emailRecipient": "manager@sentirx.ai",
+      "digestFrequency": "Daily",
+      "webhookUrl": "https://hooks.slack.com/services/T00/B00/sentirx-alerts",
+      "emergencyRiskEndpoint": "https://api.sentirx.ai/v1/escalations"
+    },
+    "theme": {
+      "accentColor": "#2563eb",
+      "displayDensity": "Comfortable",
+      "telemetryVisible": true,
+      "soundAlerts": false
+    },
+    "roles": {
+      "multiRoleAccess": true,
+      "autoApproveMinorReassignments": false,
+      "maxAutoApprovalHours": 4
+    }
+  },
+  "invoices": [
+    {
+      "id": "INV-2024-001",
+      "projectCode": "PRJ-101",
+      "projectName": "The Daily Roast (E-Commerce)",
+      "clientName": "ABC Roasting Co",
+      "milestone": "Milestone 1: Architectural Foundation & Auth Microservices",
+      "amount": 160000,
+      "hoursLogged": 96,
+      "hourlyRate": 1500,
+      "status": "Paid",
+      "dueDate": "2024-10-15",
+      "issuedDate": "2024-10-01",
+      "paymentDate": "2024-10-12",
+      "paymentMethod": "Stripe Wire Transfer"
+    },
+    {
+      "id": "INV-2024-002",
+      "projectCode": "PRJ-101",
+      "projectName": "The Daily Roast (E-Commerce)",
+      "clientName": "ABC Roasting Co",
+      "milestone": "Milestone 2: Payment Gateway & Product Catalog",
+      "amount": 180000,
+      "hoursLogged": 112,
+      "hourlyRate": 1500,
+      "status": "Issued",
+      "dueDate": "2024-11-05",
+      "issuedDate": "2024-10-20",
+      "paymentDate": null,
+      "paymentMethod": "Net 15 Direct Debit"
+    },
+    {
+      "id": "INV-2024-003",
+      "projectCode": "PRJ-102",
+      "projectName": "Urban Threads (Omnichannel CRM)",
+      "clientName": "Urban Threads Inc",
+      "milestone": "Milestone 1: Customer Intake & WhatsApp Business Pipeline",
+      "amount": 120000,
+      "hoursLogged": 78,
+      "hourlyRate": 1500,
+      "status": "Draft",
+      "dueDate": "2024-11-15",
+      "issuedDate": "2024-10-22",
+      "paymentDate": null,
+      "paymentMethod": "Pending Client Approval"
+    },
+    {
+      "id": "INV-2024-004",
+      "projectCode": "PRJ-103",
+      "projectName": "BioGen Analytics Portal",
+      "clientName": "BioGen Pharma Labs",
+      "milestone": "Milestone 1: D3.js Realtime Assay Telemetry & Microservices",
+      "amount": 240000,
+      "hoursLogged": 150,
+      "hourlyRate": 1600,
+      "status": "Paid",
+      "dueDate": "2024-09-30",
+      "issuedDate": "2024-09-15",
+      "paymentDate": "2024-09-28",
+      "paymentMethod": "ACH Enterprise Transfer"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "AUD-901",
+      "timestamp": "2024-10-21 16:45:12",
+      "actor": "Alex Reed",
+      "actorRole": "Engineering Manager",
+      "actionType": "ALLOCATION_APPROVED",
+      "targetEntity": "Task TK-402 (Payment API)",
+      "targetId": "TK-402",
+      "beforeValue": {
+        "assignee": "Rahul Sharma (EMP-101)",
+        "status": "Blocked / Medical Leave"
+      },
+      "afterValue": {
+        "assignee": "Priya Nair (EMP-102)",
+        "status": "In Progress"
+      },
+      "justification": "Reallocated to Priya Nair (Score: 0.941, 0 leave conflict) to prevent 3-day sprint milestone delay.",
+      "complianceVerified": true
+    },
+    {
+      "id": "AUD-902",
+      "timestamp": "2024-10-20 11:20:05",
+      "actor": "System AI Engine",
+      "actorRole": "Autonomous Monitor",
+      "actionType": "RISK_FLAG_RAISED",
+      "targetEntity": "Milestone M2 (Sprint 14)",
+      "targetId": "PRJ-101",
+      "beforeValue": {
+        "slackDays": 3,
+        "riskLevel": "Low"
+      },
+      "afterValue": {
+        "slackDays": 0,
+        "riskLevel": "Critical"
+      },
+      "justification": "Scheduled medical leave for Rahul Sharma created bottleneck on critical path.",
+      "complianceVerified": true
+    },
+    {
+      "id": "AUD-903",
+      "timestamp": "2024-10-18 09:30:00",
+      "actor": "Alex Reed",
+      "actorRole": "Engineering Manager",
+      "actionType": "SETTINGS_UPDATED",
+      "targetEntity": "Allocation Weights Vector",
+      "targetId": "scoringWeights",
+      "beforeValue": {
+        "skillMatch": 50,
+        "availability": 20,
+        "overloadPenalty": 10
+      },
+      "afterValue": {
+        "skillMatch": 40,
+        "availability": 20,
+        "overloadPenalty": 15
+      },
+      "justification": "Tuned burnout penalty factor to 15% to enforce strict 80% capacity ceiling.",
+      "complianceVerified": true
+    },
+    {
+      "id": "AUD-904",
+      "timestamp": "2024-10-15 14:15:30",
+      "actor": "Alex Reed",
+      "actorRole": "Engineering Manager",
+      "actionType": "TIMESHEET_APPROVED",
+      "targetEntity": "Timesheet #42",
+      "targetId": "EMP-102",
+      "beforeValue": {
+        "status": "Submitted",
+        "hours": 40.0
+      },
+      "afterValue": {
+        "status": "Approved",
+        "hours": 40.0
+      },
+      "justification": "Verified against merged GitHub PRs #142 and #144 for Stripe Webhooks.",
+      "complianceVerified": true
+    }
+  ],
+  "skillGaps": [
+    {
+      "id": "GAP-01",
+      "skillName": "Stripe & Webhook Checkout",
+      "category": "Backend / Payments",
+      "demandScore": 94,
+      "projectsRequiring": [
+        "PRJ-101",
+        "PRJ-102"
+      ],
+      "squadSupplyCount": 2,
+      "proficientEngineers": [
+        "Priya Nair (4.9)",
+        "Rahul Sharma (4.8)"
+      ],
+      "status": "Optimal Coverage",
+      "statusLevel": "success",
+      "recommendation": "Cross-train Sarah Jenkins to establish a third redundancy engineer."
+    },
+    {
+      "id": "GAP-02",
+      "skillName": "Kubernetes & Cloud Helm",
+      "category": "DevOps / Cloud",
+      "demandScore": 88,
+      "projectsRequiring": [
+        "PRJ-101",
+        "PRJ-103"
+      ],
+      "squadSupplyCount": 1,
+      "proficientEngineers": [
+        "Marcus Vance (4.9)"
+      ],
+      "status": "Single Point of Failure",
+      "statusLevel": "warning",
+      "recommendation": "Bottleneck identified: Pair Marcus Vance with Vikram Rao on Helm chart automation."
+    },
+    {
+      "id": "GAP-03",
+      "skillName": "Python FastAPI & AsyncIO",
+      "category": "Backend Architecture",
+      "demandScore": 92,
+      "projectsRequiring": [
+        "PRJ-101",
+        "PRJ-102",
+        "PRJ-103"
+      ],
+      "squadSupplyCount": 3,
+      "proficientEngineers": [
+        "Priya Nair (4.9)",
+        "Vikram Rao (4.7)",
+        "Marcus Vance (4.5)"
+      ],
+      "status": "Well Balanced",
+      "statusLevel": "success",
+      "recommendation": "Sufficient squad depth for next 3 sprint cycles."
+    },
+    {
+      "id": "GAP-04",
+      "skillName": "Next.js 14 Server Actions",
+      "category": "Frontend / Fullstack",
+      "demandScore": 78,
+      "projectsRequiring": [
+        "PRJ-102"
+      ],
+      "squadSupplyCount": 1,
+      "proficientEngineers": [
+        "Sarah Jenkins (4.7)"
+      ],
+      "status": "Moderate Capacity",
+      "statusLevel": "info",
+      "recommendation": "Schedule Next.js App Router workshop for Rahul Sharma and Anu Deshmukh."
+    }
+  ],
+  "compensationReviews": [
+    {
+      "employeeId": "EMP-102",
+      "name": "Priya Nair",
+      "role": "Fullstack & Payment Specialist",
+      "currentSalary": "\u20b918,50,000 / yr",
+      "overallScore": 0.94,
+      "metrics": {
+        "performance": 0.98,
+        "skillCurrency": 0.96,
+        "utilizationEfficiency": 0.92,
+        "reliability": 0.95,
+        "feedbackRating": 0.94
+      },
+      "band": "Retention Priority",
+      "recommendation": "Suggest Salary Increase (+12% to \u20b920,70,000) & Retention Bonus",
+      "justificationRequired": true,
+      "trend": "Sustained High (3 Consecutive Review Cycles)",
+      "strengths": [
+        "Zero delivery slippage",
+        "Flawless Stripe API integration",
+        "High squad mentorship"
+      ]
+    },
+    {
+      "employeeId": "EMP-101",
+      "name": "Rahul Sharma",
+      "role": "Senior Backend Engineer",
+      "currentSalary": "\u20b921,00,000 / yr",
+      "overallScore": 0.88,
+      "metrics": {
+        "performance": 0.9,
+        "skillCurrency": 0.92,
+        "utilizationEfficiency": 0.86,
+        "reliability": 0.88,
+        "feedbackRating": 0.92
+      },
+      "band": "Merit Increase Recommended",
+      "recommendation": "Suggest Merit Increase (+8% to \u20b922,68,000)",
+      "justificationRequired": true,
+      "trend": "Stable Top Performer",
+      "strengths": [
+        "High core backend velocity",
+        "Complex SQL optimization"
+      ]
+    },
+    {
+      "employeeId": "EMP-103",
+      "name": "Marcus Vance",
+      "role": "Principal DevOps & SRE",
+      "currentSalary": "\u20b924,00,000 / yr",
+      "overallScore": 0.91,
+      "metrics": {
+        "performance": 0.94,
+        "skillCurrency": 0.95,
+        "utilizationEfficiency": 0.88,
+        "reliability": 0.92,
+        "feedbackRating": 0.9
+      },
+      "band": "Retention Priority",
+      "recommendation": "Suggest Retention Priority & Infrastructure Lead Promotion",
+      "justificationRequired": true,
+      "trend": "Sustained High",
+      "strengths": [
+        "99.98% infrastructure uptime",
+        "Automated CI/CD pipelines"
+      ]
+    },
+    {
+      "employeeId": "EMP-105",
+      "name": "Sarah Jenkins",
+      "role": "UI/UX Lead & Design Systems",
+      "currentSalary": "\u20b916,00,000 / yr",
+      "overallScore": 0.82,
+      "metrics": {
+        "performance": 0.85,
+        "skillCurrency": 0.84,
+        "utilizationEfficiency": 0.8,
+        "reliability": 0.82,
+        "feedbackRating": 0.85
+      },
+      "band": "Retain Stable",
+      "recommendation": "Hold \u2014 Scheduled for next mid-year promotion cycle",
+      "justificationRequired": false,
+      "trend": "Stable",
+      "strengths": [
+        "High design precision",
+        "Clean component architecture"
+      ]
+    },
+    {
+      "employeeId": "EMP-104",
+      "name": "Vikram Rao",
+      "role": "Cloud Architect & Security",
+      "currentSalary": "\u20b919,00,000 / yr",
+      "overallScore": 0.86,
+      "metrics": {
+        "performance": 0.88,
+        "skillCurrency": 0.9,
+        "utilizationEfficiency": 0.82,
+        "reliability": 0.87,
+        "feedbackRating": 0.88
+      },
+      "band": "Merit Increase Recommended",
+      "recommendation": "Suggest Merit Increase (+7% to \u20b920,33,000)",
+      "justificationRequired": true,
+      "trend": "Positive Growth",
+      "strengths": [
+        "SOC 2 Type II audit compliance",
+        "Zero vulnerability leaks"
+      ]
+    }
+  ]
+}
